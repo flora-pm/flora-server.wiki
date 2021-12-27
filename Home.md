@@ -1,0 +1,5 @@
+Welcome to Flora's development wiki. If you are new to the project, please read (in order):
+
+1. The [Contributing Guide](https://github.com/flora-pm/flora-server/blob/development/CONTRIBUTING.md)
+2. The [Code of Conduct](https://github.com/flora-pm/flora-server/blob/development/CODE_OF_CONDUCT.md)
+3. The Architecture and Design page
