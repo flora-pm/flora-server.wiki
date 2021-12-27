@@ -18,7 +18,7 @@ All data that is not a package tarball is saved in a PostgreSQL 14 database.
 
 Session Ids are stored in browser cookies, with a default TTL of 1 week when the user wishes to be remembered.
 
-Package tarballs are to be stored in an S3-compatible service.
+Package tarballs are to be stored in an S3-compatible service when you need to be 12-Factor compliant, or on FS if you need to.
 
 Fundamentally, everything but caching has to be accessible from any applicative server. Load-balancing must be made very easy.
 
