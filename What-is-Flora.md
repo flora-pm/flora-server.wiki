@@ -10,15 +10,15 @@ Long answer: Hackage has made certain decisions that go in the opposite directio
 
 ## So, what changes?
 
-### Data storage
-  * Using PostgreSQL instead of an in-memory data store
-  * Less RAM-hungry than Hackage for similar workloads
-  * Sustainable reverse-dependencies graph
-
 ### User Interface
   * Accessibility, especially through [ARIA](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA)
   * Responsive interface
   * Dark and Light modes
+
+### Data storage
+  * Using PostgreSQL instead of an in-memory data store
+  * Less RAM-hungry than Hackage for similar workloads
+  * Sustainable reverse-dependencies graph
 
 ### Data model
   * Categories are curated to remove duplicates and redundancy
