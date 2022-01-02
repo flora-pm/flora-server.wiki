@@ -2,7 +2,7 @@
 
 Flora is an unofficial alternative index for the Haskell ecosystem. It aims at providing a better experience when looking for packages in the ecosystem, and addressing long-standing shortcomings that the existing tooling have accumulated.
 
-## But can't you simply patch Haddock?
+## But can't you simply patch Hackage?
 
 Short answer: We already contribute to Hackage.
 
