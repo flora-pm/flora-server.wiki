@@ -9,7 +9,7 @@ Short answer: We already contribute to Hackage.
 
 Long answer: Hackage has made certain decisions that go in the opposite direction to where we are going. Operational concerns, and the need for extreme stability prevent some of our ideas and methods from being fully applicable in the context of Hackage. We would like Flora to be also a ground for innovation and faster feature development.
 
-That being said, cross-pollination is a thing, and we hope not only to get good ideas from Hackage & Cabal, but contribute to their evolution myself. No conflict, no influence war, no ecosystem splitting. This is done hand-in-hand, in both cooperation and competition.
+That being said, cross-pollination is a thing, and we hope not only to get good ideas from Hackage & Cabal, but contribute to their evolution. No conflict, no influence war, no ecosystem splitting. This is done hand-in-hand, in both cooperation and competition.
 
 ## What are the differences?
 
