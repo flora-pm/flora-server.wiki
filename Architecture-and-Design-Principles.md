@@ -1,8 +1,8 @@
 ## Design Principles (in order, TL;DR)
 
 * [12-factor](https://12factor.net) principles
-* No necessary JS to use the website
 * Be accessible
+* Minimal JS requirements
 * Be self-hostable
 
 ## Architecture
