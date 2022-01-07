@@ -21,4 +21,6 @@ Few JS dependencies are required, and it should be a past of least resistance du
 
 ### Logging & Metrics
 
-Logging and metrics are first-class components of the server. Optional integrations are available for Prometheus and Sentry.
+Logging and metrics are first-class components of the server. Optional integrations are available for:
+* Prometheus
+* Sentry.
