@@ -9,7 +9,7 @@
 
 ### Web interface
 
-The web interface is served by Servant endpoints, and the UI is designed with Tailwind CSS. A mix of HTML classes and CSS rules is used, when deemed appropriate.
+The web interface is served by Servant endpoints, and the UI is designed with CSS. A mix of HTML classes and CSS rules is used, when deemed appropriate.
 Few JS dependencies are required, and it should be a past of least resistance during development.
 
 ### Storage
