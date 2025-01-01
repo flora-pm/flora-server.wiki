@@ -7,6 +7,10 @@
 
 ## Architecture
 
+![flora-schema-2025-01](https://github.com/user-attachments/assets/28f0fdd5-8c3b-43af-900d-c472d6402cfe)
+
+https://excalidraw.com/#json=VaoQ4J_IGx4dLt_-Kk9Td,wL4N1kRCPaR_1XzBTHFHVg
+
 ### Web interface
 
 The web interface is served by Servant endpoints, and the UI is designed with CSS. A mix of HTML classes and CSS rules is used, when deemed appropriate.
