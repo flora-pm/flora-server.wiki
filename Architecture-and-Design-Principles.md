@@ -13,7 +13,7 @@ https://excalidraw.com/#json=VaoQ4J_IGx4dLt_-Kk9Td,wL4N1kRCPaR_1XzBTHFHVg
 
 ### Web interface
 
-The web interface is served by Servant endpoints, and the UI is designed with CSS. A mix of HTML classes and CSS rules is used, when deemed appropriate.
+The web interface is served by Servant endpoints.
 Few JS dependencies are required, and it should be a past of least resistance during development.
 
 ### Storage
