@@ -25,7 +25,7 @@ That being said, cross-pollination is a thing, and we hope not only to get good 
 
 ### Data model
   * Categories are curated to remove duplicates and redundancy
-  * Namespaces, to avoid conflict for a name. When used in *read-only* copy of Hackage, two namespaces exist: `@haskell`, for core and boot libraries, and `@hackage` for the rest.
+  * Namespaces, to avoid conflict for a name
 
 ## What is next
 
