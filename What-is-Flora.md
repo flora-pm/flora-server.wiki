@@ -20,7 +20,6 @@ That being said, cross-pollination is a thing, and we hope not only to get good 
 
 ### Data storage
   * Using PostgreSQL instead of an in-memory data store
-  * Less RAM-hungry than Hackage for similar workloads
   * Sustainable reverse-dependencies graph
 
 ### Data model
