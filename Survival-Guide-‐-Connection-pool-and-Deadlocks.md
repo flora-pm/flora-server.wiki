@@ -69,8 +69,8 @@ withReadWritePool . withReadOnlyPool pool $ do -- ⬅️ 2 connections will be a
                                       -- the packages that this package depends on.
     dependencyPackages upsertPackage 
     -- They are released here
-  pooledForConcurrentlyN_ connections -- ⬅️ And these N more conns are re-acquired here to register the dependencies
-                                      -- associated with the package.
+  pooledForConcurrentlyN_ connections -- ⬅️ And these N more conns are re-acquired here to register
+                                      -- the dependencies associated with the package.
     dependencies persistImportDependency 
 ```
 
