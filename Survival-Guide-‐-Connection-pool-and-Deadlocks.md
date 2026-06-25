@@ -62,7 +62,8 @@ And in a fit of inattention, you lay out the connection access as such:
 
 ```haskell,nos
 withReadWritePool . withReadOnlyPool pool $ do -- ⬅️ 2 connections will be acquired by each operation,
-                                               --   because we wanted to separate read-write and read-only operations.
+                                               -- because we wanted to separate read-write
+                                               -- and read-only operations.
   upsertPackage package -- ⬅️ 1 connection is acquired here to upsert the package.
   pooledForConcurrentlyN_ connections -- ⬅️ N more conns are acquired/transactions are started to upsert
                                       -- the packages that this package depends on.
