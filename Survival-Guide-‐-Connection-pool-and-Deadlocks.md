@@ -89,10 +89,10 @@ Which indeed makes the various inserts sequential, but this simplification is wo
 
 ## What I learned
 
-* This was starting from a good intention: Release connections when not needed, and especially during other expensive operations
-* This needed a fuller view of the code that was around before
-* If I had written down my expectations and compared it to all the code (and not just the changed parts highlighted in a `diff` I would have probably spotted something. Even more certain if I was pairing with someone else.
-* Glory be to PostgreSQL's own observability utilities like `pg_stat_activity`
-* Glory be to logging the time it takes for a connection to be acquired from the pool
+* This was starting from a good intention: Release connections when not needed, and especially during other expensive operations.
+* This needed a fuller view of the code that was around before.
+* If I had written down my expectations and compared it to all the code (and not just the changed parts highlighted in a `diff`) I would have probably spotted something. Even more certain if I was pairing with someone else.
+* Glory be to PostgreSQL's own observability utilities like `pg_stat_activity`.
+* Glory be to logging the time it takes for a connection to be acquired from the pool.
 
 Thanks for reading so far. I hope others will learn from my mistakes and their resolution.
