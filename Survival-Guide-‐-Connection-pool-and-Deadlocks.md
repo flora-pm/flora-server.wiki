@@ -63,7 +63,8 @@ And in a fit of inattention, you lay out the connection access as such:
 ```haskell,nos
 withReadWritePool . withReadOnlyPool pool $ do -- ⬅️ 2 connections will be acquired by each operation,
                                                -- because we wanted to separate read-write
-                                               -- and read-only operations.
+                                               -- and read-only operations but couldn't be arsed
+                                               -- to make `withReadWritePool` handle read-only operations.
   upsertPackage package -- ⬅️ 1 connection is acquired here to upsert the package.
   pooledForConcurrentlyN_ connections -- ⬅️ N more conns are acquired/transactions are started to upsert
                                       -- the packages that this package depends on.
@@ -79,7 +80,7 @@ Without surprise, the fix looks like this:
 
 ```haskell
 withReadWritePool pool $ do -- ⬅️ Open one connection, and release it at the end of the do-block.
-  upsertPackage package -- 
+  upsertPackage package 
   forM_ dependencyPackages upsertPackage 
   forM_ dependencies persistImportDependency
 ```
