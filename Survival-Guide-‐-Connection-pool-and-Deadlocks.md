@@ -68,13 +68,12 @@ withReadWritePool . withReadOnlyPool pool $ do -- ⬅️ 2 connections will be a
   pooledForConcurrentlyN_ connections -- ⬅️ N more conns are acquired/transactions are started to upsert
                                       -- the packages that this package depends on.
     dependencyPackages upsertPackage 
-    -- They are released here
   pooledForConcurrentlyN_ connections -- ⬅️ And these N more conns are re-acquired here to register
                                       -- the dependencies associated with the package.
     dependencies persistImportDependency 
 ```
 
-And so we have a problem here: Let's say you provisioned 15 connections per application. You acquire 1 connection, which starts a transaction, then you try to acquire 15×2 transactions simultaneously. Since we do not have that many connections available, each worker is thus stuck, waiting for their second connection that will never arrive.
+And so we have a problem here: Let's say you provisioned 15 connections per application. You acquire 1 connection, which starts a transaction, then you try to acquire 15×2 transactions simultaneously in the first `pooledForConcurrentlyN_`. Since we do not have that many connections available, each worker is thus stuck, waiting for their second connection that will never arrive.
 
 Without surprise, the fix looks like this:
 
